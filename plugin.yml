@@ -1,5 +1,5 @@
 name: TestAnalyse
 version: 1.0.0
-main: src/main.lua
+main: main.lua
 api: 1
 description: Plugin piégé exprès pour tester l'analyse automatique du catalogue
